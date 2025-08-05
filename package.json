@@ -8,10 +8,8 @@
   },
   "keywords": [
     "mode",
-    "js",
     "esmodules",
-    "common",
-    "js"
+    "commonjs"
   ],
   "author": "Mamani Milton",
   "license": "MIT",
