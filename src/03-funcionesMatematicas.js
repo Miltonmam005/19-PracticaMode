@@ -6,6 +6,7 @@ function restar (num1,num2){
     return num1 - num2;
 }
 
+// importa este ejercicio
 module.exports = {
 sumar, 
 restar
